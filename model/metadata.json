@@ -1,0 +1,36 @@
+{
+  "metrics": {
+    "accuracy": 0.875,
+    "precision": 0.8779,
+    "recall": 0.9274,
+    "f1_score": 0.902,
+    "auc_roc": 0.9601,
+    "cv_mean": 0.897,
+    "cv_std": 0.0103,
+    "confusion_matrix": [
+      [
+        60,
+        16
+      ],
+      [
+        9,
+        115
+      ]
+    ],
+    "train_size": 800,
+    "test_size": 200
+  },
+  "coefficients": {
+    "nilai_rata2": 2.0739,
+    "kehadiran_pct": 1.4426,
+    "tugas_selesai": 1.708,
+    "ujian_akhir": 2.0375
+  },
+  "intercept": 1.6004,
+  "features": [
+    "nilai_rata2",
+    "kehadiran_pct",
+    "tugas_selesai",
+    "ujian_akhir"
+  ]
+}
